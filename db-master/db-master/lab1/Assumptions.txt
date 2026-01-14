@@ -1,0 +1,3 @@
+Assume a person can not be an actor and a director. 
+Assume episode can not exist without belonging to a series. 
+Assume an episode can not exist without being directed by a director. 
